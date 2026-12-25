@@ -1,21 +1,21 @@
 {
  "auditor": "TapeOut Audit",
  "version": "1.0",
- "generatedAt": "2026-12-25T17:47:58Z",
+ "generatedAt": "2026-12-25T22:57:25Z",
  "chainId": 196,
  "pinnedBlock": {
-  "number": 79451733,
-  "hash": "0x2ec6038c754397a5dba59a6071e248e14c8c0dcd28ba450aaa88574581688210",
-  "timestamp": 1798220769,
-  "time": "2026-12-25T17:46:09Z"
+  "number": 79470291,
+  "hash": "0x4d7c1bdd856a64722dc6a87576c9f4a81ff5af2294b79b4cc879f2b5591a599c",
+  "timestamp": 1798239327,
+  "time": "2026-12-25T22:55:27Z"
  },
  "operators": {
   "pinnedHashAgree": true,
   "readsAgree": true,
   "heads": {
-   "okx": 79451735,
-   "okx2": 79451735,
-   "drpc": 79451735
+   "okx": 79470293,
+   "okx2": 79470294,
+   "drpc": 79470294
   },
   "okx": [
    "https://rpc.xlayer.tech",
@@ -37,12 +37,12 @@
    "title": "Two independent node operators agree",
    "plainEnglish": "Two separate companies running X Layer nodes report exactly the same block and the same contract data.",
    "status": "PASS",
-   "detail": "OKX and dRPC return the same hash for block 79451733 and identical answers for 15,852 contract reads (10 sections compared by SHA-256).",
+   "detail": "OKX and dRPC return the same hash for block 79470291 and identical answers for 15,852 contract reads (10 sections compared by SHA-256).",
    "evidence": {
-    "block": 79451733,
-    "okxHash": "0x2ec6038c754397a5dba59a6071e248e14c8c0dcd28ba450aaa88574581688210",
-    "drpcHash": "0x2ec6038c754397a5dba59a6071e248e14c8c0dcd28ba450aaa88574581688210",
-    "okxSecondHostHash": "0x2ec6038c754397a5dba59a6071e248e14c8c0dcd28ba450aaa88574581688210",
+    "block": 79470291,
+    "okxHash": "0x4d7c1bdd856a64722dc6a87576c9f4a81ff5af2294b79b4cc879f2b5591a599c",
+    "drpcHash": "0x4d7c1bdd856a64722dc6a87576c9f4a81ff5af2294b79b4cc879f2b5591a599c",
+    "okxSecondHostHash": "0x4d7c1bdd856a64722dc6a87576c9f4a81ff5af2294b79b4cc879f2b5591a599c",
     "readsCompared": 15852,
     "sectionDigestsOkx": {
      "implSlot": "0162087c1c9bfa20eab41c767cbd6b1c194fc62a59492922c9d0916cb1bdc2d3",
@@ -54,7 +54,7 @@
      "names": "1e139a8be76154e6bca5e424271462699fa3a4cdf1d6db8c43b21f82cb98ee78",
      "opened": "53198d3933a891625368818310ff3bc317783c64aa37daa167d3db1ad001c164",
      "accounts": "f203563c612e0fb16947104189f9b688a4fc748677337e93309e2dae46c4ea1c",
-     "pathCount": "fc547ec7352d26c09d1172a7f6e608ebc2eab4ce7ef9190ed73d312e6fc19997"
+     "pathCount": "f09628f5baeadf23ad9489130b076395c1e0bb017c126758c2fe431782325284"
     },
     "sectionDigestsDrpc": {
      "implSlot": "0162087c1c9bfa20eab41c767cbd6b1c194fc62a59492922c9d0916cb1bdc2d3",
@@ -66,7 +66,7 @@
      "names": "1e139a8be76154e6bca5e424271462699fa3a4cdf1d6db8c43b21f82cb98ee78",
      "opened": "53198d3933a891625368818310ff3bc317783c64aa37daa167d3db1ad001c164",
      "accounts": "f203563c612e0fb16947104189f9b688a4fc748677337e93309e2dae46c4ea1c",
-     "pathCount": "fc547ec7352d26c09d1172a7f6e608ebc2eab4ce7ef9190ed73d312e6fc19997"
+     "pathCount": "f09628f5baeadf23ad9489130b076395c1e0bb017c126758c2fe431782325284"
     },
     "operators": {
      "okx": [
@@ -84,14 +84,14 @@
    "title": "Data is fresh",
    "plainEnglish": "The audit read the chain as it was moments ago, not an old copy.",
    "status": "PASS",
-   "detail": "Pinned block 79451733 is 16 s old at read time (limit 300 s, the TapeKit maxBlockAgeSeconds rule).",
+   "detail": "Pinned block 79470291 is 18 s old at read time (limit 300 s, the TapeKit maxBlockAgeSeconds rule).",
    "evidence": {
-    "blockTimestamp": 1798220769,
-    "ageSeconds": 16,
+    "blockTimestamp": 1798239327,
+    "ageSeconds": 18,
     "heads": {
-     "okx": 79451735,
-     "okx2": 79451735,
-     "drpc": 79451735
+     "okx": 79470293,
+     "okx2": 79470294,
+     "drpc": 79470294
     }
    }
   },
@@ -238,16 +238,14 @@
    "title": "Numbering is append-only",
    "plainEnglish": "Processor numbers and circuit numbers only ever grow; nothing was renumbered or erased since the last run.",
    "status": "PASS",
-   "detail": "Previous run (block 79425754): 507 processors / 12,929 circuit ids; now 508 / 12,930. All earlier processor addresses are unchanged and no processor's nextId went down.",
+   "detail": "Previous run (block 79451733): 508 processors / 12,930 circuit ids; now 508 / 12,930. All earlier processor addresses are unchanged and no processor's nextId went down.",
    "evidence": {
-    "previousBlock": 79425754,
-    "previousCount": 507,
+    "previousBlock": 79451733,
+    "previousCount": 508,
     "count": 508,
     "changedIndexes": [],
     "nextIdDecreased": [],
-    "newProcessors": [
-     507
-    ]
+    "newProcessors": []
    }
   },
   {
@@ -268,14 +266,14 @@
    "title": "Website files match their on-chain fingerprints",
    "plainEnglish": "Every byte of every on-chain website we re-read hashes to exactly the fingerprint its owner published, so nobody can swap content unnoticed.",
    "status": "WARN",
-   "detail": "Re-read 86 files / 15,999,997 bytes this run (rotating budget 16,000,000 bytes/run): 86 match their declared SHA-256 and size. Coverage: 8970/8974 files (448,690,340/448,930,340 bytes) currently verified against their latest version. fileInfo for all files is identical on OKX and dRPC. 4 file(s) are UNFINISHED UPLOADS: the owner declared the SHA-256 of a larger file but only 24000, 96000, 96000 bytes (whole 24,000-byte chunks) were ever stored, so TapeKit readers will refuse them: 1.2.231.tape/programs/program-eb68f0502c83434d/vendor/three/build/three.core.js; 10.2.4.tape/releases/r-bb49d8168acb-23e0bf10/vendor/docsify.min.js; 4889.2.323.tape/assets/img-02.webp; 1413.2.265.tape/img/67796d80-2.jpg.",
+   "detail": "Re-read 136 files / 16,000,000 bytes this run (rotating budget 16,000,000 bytes/run): 136 match their declared SHA-256 and size. Coverage: 8977/8981 files (448,795,957/449,035,957 bytes) currently verified against their latest version. fileInfo for all files is identical on OKX and dRPC. 4 file(s) are UNFINISHED UPLOADS: the owner declared the SHA-256 of a larger file but only 24000, 96000, 96000 bytes (whole 24,000-byte chunks) were ever stored, so TapeKit readers will refuse them: 1.2.231.tape/programs/program-eb68f0502c83434d/vendor/three/build/three.core.js; 10.2.4.tape/releases/r-bb49d8168acb-23e0bf10/vendor/docsify.min.js; 4889.2.323.tape/assets/img-02.webp; 1413.2.265.tape/img/67796d80-2.jpg.",
    "evidence": {
-    "sites": 217,
-    "files": 8974,
-    "filesReadThisRun": 86,
-    "bytesVerifiedThisRun": 15999997,
-    "filesVerifiedCurrent": 8970,
-    "totalBytes": 448930340,
+    "sites": 218,
+    "files": 8981,
+    "filesReadThisRun": 136,
+    "bytesVerifiedThisRun": 16000000,
+    "filesVerifiedCurrent": 8977,
+    "totalBytes": 449035957,
     "noDeclaredHash": 0,
     "problems": [],
     "unfinishedUploads": [
@@ -328,11 +326,11 @@
    "title": "Paid-name records are consistent",
    "plainEnglish": "Each container's 'paid until' date and its live/not-live status tell the same story.",
    "status": "PASS",
-   "detail": "Of 433 opened containers: 140 live (activated), 28 expired, 265 never paid. isContainerLive() agrees with containerPaidUntil() > block time for all. Current monthlyFee = 0 wei (0 OKB) on X Layer.",
+   "detail": "Of 433 opened containers: 141 live (activated), 28 expired, 264 never paid. isContainerLive() agrees with containerPaidUntil() > block time for all. Current monthlyFee = 0 wei (0 OKB) on X Layer.",
    "evidence": {
-    "live": 140,
+    "live": 141,
     "expired": 28,
-    "neverPaid": 265,
+    "neverPaid": 264,
     "monthlyFeeWei": "0",
     "inconsistent": []
    }
@@ -344,10 +342,10 @@
    "status": "FAIL",
    "detail": "Upgrade to UNAUDITED code: [{'block': 75368048, 'contract': 'Processor factory', 'event': 'Upgraded', 'tx': '0xdc1e1dd122e0fe295958067f0c924c01a5999715e8f5be0659f20ba56acc6368', 'implementation': '0x336e9f0f4c3fee7c8c803377e4dea00293f4ae2a'}]",
    "evidence": {
-    "blocksScanned": 8456687,
-    "blocksSinceDeploy": 8456687,
+    "blocksScanned": 8475245,
+    "blocksSinceDeploy": 8475245,
     "coveragePct": 100.0,
-    "recentContiguousBlocks": 8456687,
+    "recentContiguousBlocks": 8475245,
     "deployBlock": 70995047,
     "events": [
      {
@@ -481,10 +479,10 @@
    "title": "Event history matches current state",
    "plainEnglish": "Every 'container opened' and 'file written' event we found points at a real, correctly-derived container.",
    "status": "PASS",
-   "detail": "433 Opened events and FileSet events for 217 containers found in the scanned history; every one maps to a container the live enumeration also finds, with the same processor and #ID.",
+   "detail": "433 Opened events and FileSet events for 218 containers found in the scanned history; every one maps to a container the live enumeration also finds, with the same processor and #ID.",
    "evidence": {
     "openedEvents": 433,
-    "fileSetContainers": 217,
+    "fileSetContainers": 218,
     "mismatched": [],
     "fileSetUnknownContainers": [],
     "coveragePct": 100.0
@@ -495,14 +493,14 @@
   "processors": 508,
   "circuits": 12930,
   "openedContainers": 433,
-  "sites": 217,
-  "files": 8974,
-  "siteBytes": 448930340,
-  "filesVerifiedThisRun": 86,
-  "bytesVerifiedThisRun": 15999997,
-  "filesVerifiedCurrent": 8970,
+  "sites": 218,
+  "files": 8981,
+  "siteBytes": 449035957,
+  "filesVerifiedThisRun": 136,
+  "bytesVerifiedThisRun": 16000000,
+  "filesVerifiedCurrent": 8977,
   "unfinishedUploads": 4,
-  "liveContainers": 140,
+  "liveContainers": 141,
   "monthlyFeeWei": "0",
   "logCoveragePct": 100.0,
   "factorySealed": false,
@@ -1879,6 +1877,17 @@
     "unfinished": 0
    },
    {
+    "container": "0xec8f6a371212d82578cfae81137cee888b12e928",
+    "name": "2526.2.323.tape",
+    "processor": 323,
+    "circuitId": 2526,
+    "files": 5,
+    "bytes": 102483,
+    "verifiedFiles": 5,
+    "problems": 0,
+    "unfinished": 0
+   },
+   {
     "container": "0xe2894516c0809451de0998261b631c9318bb7b74",
     "name": "2967.2.323.tape",
     "processor": 323,
@@ -2345,9 +2354,9 @@
     "name": "5.2.409.tape",
     "processor": 409,
     "circuitId": 5,
-    "files": 580,
-    "bytes": 1798429,
-    "verifiedFiles": 580,
+    "files": 582,
+    "bytes": 1801563,
+    "verifiedFiles": 582,
     "problems": 0,
     "unfinished": 0
    },
@@ -2958,10 +2967,10 @@
    }
   ]
  },
- "lookupSha256": "3b7b0bbe611099d70a5446f42e1ee0dcba102bc28dfb242b9a862af4a01a5d6d",
+ "lookupSha256": "4c26b341243a34f65967f45f5d792dbabc57cd5d3ed82077c4de289ede7c67ec",
  "notes": [],
- "reportSha256": "b1b4c77b1c8dc322ab568fbc6998c4283496a8f6757b8de2f77e4a0ecc6ffa47",
- "runtimeSeconds": 107.3,
+ "reportSha256": "bf0f65b7765b06f02ee9382659aec4a1ea7e709125e78fcf4880ddd33d0be244",
+ "runtimeSeconds": 115.7,
  "passStreak": 0,
  "history": [
   {
@@ -5438,17 +5447,32 @@
    "bytesVerified": 15999997,
    "live": 140,
    "logCov": 100.0
+  },
+  {
+   "t": "2026-12-25T22:57:25Z",
+   "block": 79470291,
+   "passed": 12,
+   "warned": 2,
+   "failed": 2,
+   "total": 16,
+   "processors": 508,
+   "circuits": 12930,
+   "sites": 218,
+   "files": 8981,
+   "bytesVerified": 16000000,
+   "live": 141,
+   "logCov": 100.0
   }
  ],
  "proof": {
   "algorithm": "Ed25519",
   "publicKey": "e55a18b7351ff3f628f725271e3c04c32ae00b78f5425f91b15f318ba7f8444e",
   "signedMessage": "reportSha256 (UTF-8 hex string)",
-  "signature": "b2b7fc87e119feb9b7ec4c5052b92cec6fe55a21331e6ed100206ffd049f857c36b18f8d53aa43a4d36acf9ea809a7ae3f465278c16d4e7e84f17916d5033d04",
-  "sha256": "b1b4c77b1c8dc322ab568fbc6998c4283496a8f6757b8de2f77e4a0ecc6ffa47",
-  "reportBlock": 79451733,
+  "signature": "a157bcea6fd5a324190bd658757cd16cdd1872dac783e85f0fdbea9c3af7ccd8a6aa557c34a39eaa4f4822d2df01f12bfe27699253f27b523a4d0aacd528030c",
+  "sha256": "bf0f65b7765b06f02ee9382659aec4a1ea7e709125e78fcf4880ddd33d0be244",
+  "reportBlock": 79470291,
   "canonicalization": "json.dumps(report minus [runtimeSeconds, reportSha256, history, passStreak, proof], sort_keys=True, separators=(',', ':'))",
-  "otsBase64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIsbTHexyNwyKrVo+8aZjEKDSWqPZ1e43i935KDsxv+kfwEPtYNuBiNhW7lTtvo1m3020I//AILiMulVHP7qEI8SAOyusoCaAs5IYinUOTeja85Wrwczk5WFJvauZPMKsGZgjwEFUmk4rw3zTsPOYyiId2zmwI8CBwlS1jcQIMZI69u6bhqvY4lC4jQXXr36dqnxad94WWqwjwICXZK9lbpKIaDPmDRqT3yyytZnFmqWZf84EHvBDumo6KCPAgpku20IAP8vgNtfg1foGZ3vOlKgYru18y4cb7WFiDbLUI8QRrLqxQ8Ahf0EoY6RrO4wCD3+MNLvkMjiwraHR0cHM6Ly9ib2IuYnRjLmNhbGVuZGFyLm9wZW50aW1lc3RhbXBzLm9yZ//wEFvFW+IDs9bikkICEFEOsj4I8SDfZAgRyTvlooamdFrFVJvI9ytqPaDTdUKlsBPdu/S0zwjwIPLpmIWeiUHO/rXeWIpuhhcKFHvYrAejk+VWmmEH98czCPAg0nYGX7oe7L8fn0CXf/CdhQrJKsvF1aAvxjQMqwqN9NQI8QRrLqxP8Ag6lk86zwNenQCD3+MNLvkMjiMiaHR0cHM6Ly9idGMuY2FsZW5kYXIuY2F0YWxsYXh5LmNvbf/wCGAcDg8u5R3TCPAQYpwe7tX6Jlqrd5yrb3VXpwjxIPxiuVh7KIAmj/RRVNF43nndknGo967k/pYuJcwpF4QVCPAgFvT38DHxOWNwh9IokDo/M0MZzR62XZtSLo4YGyJix7kI8CA8qikdZJNIXyJ0yKqkwNrKGc+TAGwOn5xOgq9XZM888wjxBGsurE/wCLcOyh4oYWc5AIPf4w0u+QyOLi1odHRwczovL2FsaWNlLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmfwEHO4L9k7CriaEkdSmnnM+M4I8SCWczp0+bcPHNWwQupIEa/+xBNw02oOE0aC44HRRqxiWgjxIO1I+ZrS5tlw/yCu1OyJ/0+SeEv/CXOQnD4xxk3wk9OPCPEgfdOSBipxXK+JGoOBx7aJYhAR6L0F9JK8aIAIrDImS70I8CAPpMH0c+n8n8/cmce1q1Fux15c1ZM6lFS2ZX5IJM3ozAjxBGsurE/wCJqbg9Iac4G7AIPf4w0u+QyOKShodHRwczovL2Zpbm5leS5jYWxlbmRhci5ldGVybml0eXdhbGwuY29t",
+  "otsBase64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIvw9lt3ZbBvAu6TgmWa7Eoep+cJEl54/PSIDd0z0L4kTwEGDtJt6E0koduHiPBpgiNwwI//AQAAKy7axY4pvIxmeDLp0VFQjxIIWuYft9oKqdwWR0+QyRg2NFZ1IKkC8ZWXvqJuGPThGlCPEEay701vAIC9hdcRVZMMsAg9/jDS75DI4jImh0dHBzOi8vYnRjLmNhbGVuZGFyLmNhdGFsbGF4eS5jb23/8BA9p9ZY8o76MnnX8UjhpQEdCPAgP0Vchar+phbHN6/UgK3e6FEuQNYkCrEIv8S5aSkIvTMI8SBLOHZo9AqHJ3zYBj5jGHRP/mdmFRCO/AYNag+HTZdSCQjxIGeKj6XyKOUBiMAbzs2zw/ypFZKJ5Mo4rNUfcr5RgnAdCPAgLeMLMwClr6Fz1jLnGH/4QMIjAyoo5orlKMCQe6ZJdiwI8QRrLvTW8Ai4IVyde7nSMwCD3+MNLvkMjikoaHR0cHM6Ly9maW5uZXkuY2FsZW5kYXIuZXRlcm5pdHl3YWxsLmNvbfAI2W5GGxYPnZUI8BCIAraXzN94OV1/vtoSsqCDCPAgfjI4ycQhYkaazGI797PFEft9+TKPoke26bJZ7AEDWfoI8CAwrQvvV3gD0pQJepzUXw2IbAcB8aKmkvgTcmOZIbnoaAjxBGsu9NbwCH55PuioDehHAIPf4w0u+QyOLi1odHRwczovL2FsaWNlLmJ0Yy5jYWxlbmRhci5vcGVudGltZXN0YW1wcy5vcmc=",
   "otsPending": true,
   "otsError": null,
   "confirmed": {
